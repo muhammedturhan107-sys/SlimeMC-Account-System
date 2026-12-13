@@ -1,5 +1,0 @@
-[
- {"name":"VIP","desc":"VIP rütbesi ve renkli isim.","money":5000,"crystal":0,"command":"lp user %oyuncu% parent set vip"},
- {"name":"Elmas Paketi","desc":"64 adet elmas hemen envanterine gelir.","money":500,"crystal":0,"command":"give %oyuncu% diamond 64"},
- {"name":"Özel Kılıç","desc":"Kristalle alınan özel kılıç.","money":0,"crystal":10,"command":"give %oyuncu% diamond_sword 1"}
-]
