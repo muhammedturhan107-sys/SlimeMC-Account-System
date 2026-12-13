@@ -1,0 +1,28 @@
+name: Extract site source
+on:
+  push:
+    paths:
+      - ".github/workflows/extract-site.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+actions: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Extract site archive
+        run: |
+          test -f "slime-magaza-site (3).zip"
+          mkdir -p extracted-site
+          unzip -q "slime-magaza-site (3).zip" -d extracted-site
+          find extracted-site -maxdepth 3 -type f -print
+      - name: Upload extracted source
+        uses: actions/upload-artifact@v4
+        with:
+          name: slime-magaza-site-extracted
+          path: extracted-site/
+          if-no-files-found: error
+          retention-days: 7
