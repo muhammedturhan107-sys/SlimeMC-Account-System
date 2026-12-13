@@ -1,0 +1,8 @@
+# SlimeMC hesap sistemi
+site-url: "https://slime-magaza-web.onrender.com"
+register-url: "https://slime-magaza-web.onrender.com/register"
+api-base-url: "https://slime-magaza-web.onrender.com"
+# API anahtarını sunucu dosyasında ayarla; GitHub'a veya sohbete koyma.
+api-key: ""
+request-timeout-seconds: 8
+remember-uuid-sessions: true
