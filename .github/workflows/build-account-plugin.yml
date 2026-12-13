@@ -20,5 +20,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: SlimeAccount-1.0.0
-          path: plugin/target/SlimeAccount-1.0.0.jar
+          path: plugin/target/slime-account-1.0.0.jar
           if-no-files-found: error
