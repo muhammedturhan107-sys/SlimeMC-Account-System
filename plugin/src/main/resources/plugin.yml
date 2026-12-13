@@ -1,0 +1,15 @@
+name: SlimeAccount
+version: 1.0.0
+main: tr.slime.account.SlimeAccountPlugin
+api-version: '1.21'
+author: SlimeMC
+description: SlimeMC website account authentication
+commands:
+  giris:
+    description: SlimeMC hesabına giriş yap
+    usage: /giriş <e-posta> <şifre>
+    aliases: [giriş]
+    permission: slimeaccount.login
+permissions:
+  slimeaccount.login:
+    default: true
